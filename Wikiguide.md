@@ -1,5 +1,5 @@
 * Short description of the project - [[Home]]
 * Project architecture and technologies - [[Architecture]]
 * Hosting, cloud services, deployment - [[Infrastructure]] 
+* High-level plan for implementation - [[Project]]
 * All the requirements and use cases - [[Requirements]]
-* 
