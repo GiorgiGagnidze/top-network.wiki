@@ -23,6 +23,12 @@ We will use popular React technologies:
 * [JsonWebToken](https://www.npmjs.com/package/jsonwebtoken) for authentication.
 * [Sendgrid](https://sendgrid.com/) to send emails.
 
+## Newsfeed
+
+We will use common approach of saving every user's feed in cache memory. This will be needed for one million users to show feed without delays. We will use “Push” model ([Fan-out-on-write)](https://hashnode.com/post/fan-out-on-read-or-fan-out-on-write-which-one-is-the-better-way-of-building-an-activity-feed-ciibz8ene00q1j3xt8itjh4jx))
+
+![Feed architecture](https://imgur.com/bgrUmN9)
+
 ## Testing
 We will have all types of tests:
 * Unit tests - We will use [Mocha](https://mochajs.org/) and [Chai](https://www.chaijs.com/) in backend, [Jest](https://jestjs.io/) in frontend. 
