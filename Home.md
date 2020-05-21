@@ -1,4 +1,4 @@
 The objective is to build an open source social networking platform for a specific target audience focused on privacy and transparency for our users and hosts. Building a community network based on trust and freedom of speech with minimal censorship within the law. Allow peer to peer communication, group posts and discussions, video sharing and live streaming on a secure platform. Similar functionality to existing platforms to allow users to easily adapt to the platform without additional instruction. A platform to support minimum 1 Million users, and ease of scalability. Allowing users privacy and security on a Block chain platform. Ability for freedom of speech, generic news, forums, discussions and collaborations with limited censorship.
 ***
 
-### Check [[Wikiguide]]
+* ### Check [[Wikiguide]]
