@@ -24,3 +24,5 @@ We will use popular React technologies:
 * [Sendgrid](https://sendgrid.com/) to send emails.
 
 ## Testing
+We will have all types of tests:
+* Unit tests - We will use [Mocha](https://mochajs.org/) and [Chai](https://www.chaijs.com/) in backend, [Jest](https://jestjs.io/) in frontend. 
