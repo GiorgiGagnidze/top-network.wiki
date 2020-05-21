@@ -7,6 +7,12 @@ We will use [multilayered architecture](https://en.wikipedia.org/wiki/Multitier_
 
 ## Front end
 
-We will use popular React technologies - [React Hooks](https://reactjs.org/docs/hooks-reference.html), functional components, [Redux](https://redux.js.org/) for global state management, [Material-UI](https://material-ui.com/) as an UI framework, [Axios](https://github.com/axios/axios) for communication with back end, [Notistack](https://www.npmjs.com/package/notistack) for notifications.
+We will use popular React technologies:
+* [React Hooks](https://reactjs.org/docs/hooks-reference.html)
+* Functional components 
+* [Redux](https://redux.js.org/) for global state management
+* [Material-UI](https://material-ui.com/) as an UI framework
+* [Axios](https://github.com/axios/axios) for communication with back end
+* [Notistack](https://www.npmjs.com/package/notistack) for notifications.
 
 ## Back end
