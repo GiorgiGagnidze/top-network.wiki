@@ -25,7 +25,7 @@ We will use popular React technologies:
 
 ## Newsfeed
 
-We will use common approach of saving every user's feed in cache memory. This will be needed for one million users to show feed without delays. We will use “Push” model ([Fan-out-on-write)](https://hashnode.com/post/fan-out-on-read-or-fan-out-on-write-which-one-is-the-better-way-of-building-an-activity-feed-ciibz8ene00q1j3xt8itjh4jx)
+We will use common approach of saving every user's feed in cache memory. This will be needed for one million users to show feed without delays. We will use “Push” model ([Fan-out-on-write)](https://hashnode.com/post/fan-out-on-read-or-fan-out-on-write-which-one-is-the-better-way-of-building-an-activity-feed-ciibz8ene00q1j3xt8itjh4jx) because there won't be any "star" user with hundreds of millions followers. Later we can switch to hybrid model with "Pull" and "Push" support together.
 
 ![Feed architecture](https://i.imgur.com/bgrUmN9.png)
 
