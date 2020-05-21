@@ -16,3 +16,8 @@ We will use popular React technologies:
 * [Notistack](https://www.npmjs.com/package/notistack) for notifications.
 
 ## Back end
+
+* [Mongoose ODM](https://mongoosejs.com/) to communicate with MongoDB database, create DB schema, add [methods](https://mongoosejs.com/docs/2.7.x/docs/methods-statics.html) to DB models, add [middlewares](https://mongoosejs.com/docs/middleware.html) (pre/post hooks), add pagination support for some endpoints, add plugins.
+* 
+
+## Testing
