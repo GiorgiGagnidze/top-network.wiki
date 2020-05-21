@@ -1,1 +1,2 @@
-asf
+## Tech stack
+The project will be implemented on MERN stack - [MongoDB](https://www.mongodb.com/), [Express.js](https://expressjs.com/), [React](https://reactjs.org/), [Node.js](https://nodejs.org/en/). 
