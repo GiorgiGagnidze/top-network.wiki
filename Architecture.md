@@ -4,3 +4,9 @@ The project will be implemented on MERN stack - [MongoDB](https://www.mongodb.co
 We will use [multilayered architecture](https://en.wikipedia.org/wiki/Multitier_architecture) - React SPA(single page application) on the frontend and Express REST API on the backend.
 
 ![MERN](https://www.educative.io/api/edpresso/shot/5266982947520512/image/6392882854363136)
+
+## Front end
+
+We will use popular React technologies - [React Hooks](https://reactjs.org/docs/hooks-reference.html), functional components, [Redux](https://redux.js.org/) for global state management, [Material-UI](https://material-ui.com/) as an UI framework, [Axios](https://github.com/axios/axios) for communication with back end, [Notistack](https://www.npmjs.com/package/notistack) for notifications.
+
+## Back end
