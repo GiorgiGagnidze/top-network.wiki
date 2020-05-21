@@ -26,3 +26,5 @@ We will use popular React technologies:
 ## Testing
 We will have all types of tests:
 * Unit tests - We will use [Mocha](https://mochajs.org/) and [Chai](https://www.chaijs.com/) in backend, [Jest](https://jestjs.io/) in frontend. 
+* Integration tests - [chai-http](https://www.chaijs.com/plugins/chai-http/)
+* End-to-End tests - [Cypress](https://www.cypress.io/)
