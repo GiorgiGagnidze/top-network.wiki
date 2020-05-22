@@ -11,6 +11,6 @@ For one million users after horizontally and vertically scaling our dynos we wil
 MVP atlas pricing will be around 10$ per month. 
 For one million users it will cost around 120$ per month.
 
-![atlas_pricing](https://i.imgur.com/zDNql13.png)
+![atlas_pricing](https://i.imgur.com/zdo6x6Y.png)
 
 * [RedisLabs](https://app.redislabs.com) for Redis.
