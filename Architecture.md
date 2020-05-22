@@ -15,6 +15,7 @@ We will use popular React technologies:
 * [Axios](https://github.com/axios/axios) for communication with back end
 * [Notistack](https://www.npmjs.com/package/notistack) for notifications.
 * Make sure to use virtualization for long lists(like news feed) not to overload page with a lot of DOM elements.
+* Use memoization where really needed (React.memo, PureComponent, useMemo, useCallback...).
 
 ## Back end
 
