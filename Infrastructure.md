@@ -9,7 +9,7 @@ For one million users after horizontally and vertically scaling our dynos we wil
 
 * [MongoDB atlas](https://www.mongodb.com/cloud/atlas) for MongoDB.
 MVP atlas pricing will be around 10$ per month. 
-For one million users it will cost around 120$ per month.
+For one million users it will cost around 570$ per month.
 
 ![atlas_pricing](https://i.imgur.com/zdo6x6Y.png)
 
