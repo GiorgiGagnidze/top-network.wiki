@@ -16,5 +16,4 @@ Nice to have:
 
 * Heroku
 * MongoDB atlas
-* Redis labs
 * DevOps experience
