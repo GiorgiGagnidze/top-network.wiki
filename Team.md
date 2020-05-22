@@ -7,7 +7,10 @@ Skills:
 * Redux
 * React Hooks
 * Redis
+* JWT
+* Mongoose ODM
 * Testing (Jest, Mocha, Chai, Cypress)
+
 
 Nice to have:
 
