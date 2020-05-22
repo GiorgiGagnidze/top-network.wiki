@@ -14,6 +14,7 @@ We will use popular React technologies:
 * [Material-UI](https://material-ui.com/) as an UI framework
 * [Axios](https://github.com/axios/axios) for communication with back end
 * [Notistack](https://www.npmjs.com/package/notistack) for notifications.
+* Make sure to use virtualization for long lists(like news feed) not to overload page with a lot of DOM elements.
 
 ## Back end
 
@@ -22,6 +23,7 @@ We will use popular React technologies:
 * Extensively use Express middlewares for authentication, user role checking, validation error handling. This will make architecture much simpler and easier to add new features.
 * [JsonWebToken](https://www.npmjs.com/package/jsonwebtoken) for authentication.
 * [Sendgrid](https://sendgrid.com/) to send emails.
+* Follow all the industry standards for security (like not saving passwords but "salting" and hashing it with [https://www.npmjs.com/package/bcryptjs](bcryptjs)).
 
 ## Newsfeed
 
