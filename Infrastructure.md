@@ -8,8 +8,8 @@ For one million users after horizontally and vertically scaling our dynos we wil
 ![heroku_dyno_pricing](https://i.imgur.com/5A3YzSr.png)
 
 * [MongoDB atlas](https://www.mongodb.com/cloud/atlas) for MongoDB.
-MVP atlas pricing will be around 10$. 
-For one million users it will cost around 120$.
+MVP atlas pricing will be around 10$ per month. 
+For one million users it will cost around 120$ per month.
 
 ![atlas_pricing](https://i.imgur.com/zDNql13.png)
 
