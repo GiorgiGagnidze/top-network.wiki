@@ -25,8 +25,8 @@ We will use popular React technologies:
 
 ## Newsfeed
 
-We will use common approach of saving every user's feed in cache memory. This will be needed for one million users to show feed without delays. We will use “Push” model ([Fan-out-on-write)](https://hashnode.com/post/fan-out-on-read-or-fan-out-on-write-which-one-is-the-better-way-of-building-an-activity-feed-ciibz8ene00q1j3xt8itjh4jx) because there won't be any "star" user with hundreds of millions followers. Later we can switch to hybrid model with "Pull" and "Push" support together.
-[Redis](https://redis.io/) will be used for caching.
+We will use common approach of saving every user's feed in caches. This will be needed for one million users to show feed without delays. We will use “Push” model ([Fan-out-on-write)](https://hashnode.com/post/fan-out-on-read-or-fan-out-on-write-which-one-is-the-better-way-of-building-an-activity-feed-ciibz8ene00q1j3xt8itjh4jx) because there won't be any "star" user with hundreds of millions followers. Later we can switch to hybrid model with "Pull" and "Push" support together. MongoDB will be used for caching.  
+If we consider that an average post size is 1kb and we save 200 posts in a user's feed, one feed will take 200kb disk space. For 1 million active users it will be 200kb x 1 000 000 ≈ 200 GB.  
 
 ![Feed architecture](https://i.imgur.com/bgrUmN9.png)
 
