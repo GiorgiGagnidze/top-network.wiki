@@ -27,13 +27,3 @@ We will use [MongoDB atlas](https://www.mongodb.com/cloud/atlas) to host MongoDB
 * [Mobile application publishing costs](https://www.quora.com/How-much-does-it-cost-to-publish-a-mobile-app)  
 * App Store - 99 $/year  
 * Play Store - 25 $ one time fee
-
-
-[WITH THE IMAGES ITS HARD TO CLEARLY SEE THE PRICING COMPONENTS CAN YOU CLEARLY BULLET POINT THE PRICES AND THE IMAGES CAN ACT AS SUPPORT.
-
-* DESCRIPTION                                 COMPANY   PRICE 
-* Host Server  (Node.JS and React) 1 x dyno   Heroku   $35 USD per month
-* xxx xxx 
-* xxx
-* xxx
-* xxx]
