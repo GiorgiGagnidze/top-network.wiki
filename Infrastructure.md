@@ -5,8 +5,8 @@ Price estimations below heavily depends on the actual application traffic.
 Node.js and React applications will be hosted on [Heroku](https://www.heroku.com). Heroku has built-in [CI/CD](https://en.wikipedia.org/wiki/CI/CD) pipeline and auto scaling. It can automatically scale allocated resources up-to your limit if the website is having higher traffic than usual.  
 * For the MVP we will need one Standard 1x dyno which will cost 25$ + 10$ for CI support per month.  
 * For one million users after horizontally and vertically scaling our dynos we will need to spend around 500$ per month for Heroku. We will try multiple combinations of different dyno sizings and choose the best one. For example all these combinations cost 500$: 
-1. 5 x (Standard 2x) + 1 x (Performance M)
-1. 1 x (Performance L)
+1. 5 x (Standard 2x) + (Performance M)
+1. (Performance L)
 1. 10 x (Standard 1x)
 
 ![heroku_dyno_pricing](https://i.imgur.com/5A3YzSr.png)
