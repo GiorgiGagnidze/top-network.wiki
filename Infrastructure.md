@@ -7,7 +7,7 @@ For one million users after horizontally and vertically scaling our dynos we wil
 
 [WITH THE IMAGES ITS HARD TO CLEARLY SEE THE PRICING COMPONENTS CAN YOU CLEARLY BULLET POINT THE PRICES AND THE IMAGES CAN ACT AS SUPPORT.
 
-DESCRIPTION                                 COMPANY   PRICE 
+* DESCRIPTION                                 COMPANY   PRICE 
 * Host Server  (Node.JS and React) 1 x dyno   Heroku   $35 USD per month
 * xxx xxx 
 * xxx
