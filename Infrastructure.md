@@ -23,3 +23,7 @@ For one million users if we estimate monthly image/video transfer to 30000 GB an
 ### Storage pricing  
   
 ![storage_pricing](https://i.imgur.com/p7Uc4Na.png)
+
+* [Mobile application publishing costs](https://www.quora.com/How-much-does-it-cost-to-publish-a-mobile-app)  
+App Store - 99 $/year  
+Play Store - 25 $ one time fee
