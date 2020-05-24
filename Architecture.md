@@ -31,6 +31,9 @@ We will use popular React technologies:
 
 We are going to have one code base for iOS and Android not to spend too much resources. [React Native](https://reactnative.dev/) is the best choice to build such cross-platform mobile apps.
 * [react-native-elements](https://www.npmjs.com/package/react-native-elements) - the most popular React Native UI Toolkit.
+* [React Hooks](https://reactjs.org/docs/hooks-reference.html)
+* Functional components 
+* [Redux](https://redux.js.org/) for global state management
 
 ## Newsfeed
 
