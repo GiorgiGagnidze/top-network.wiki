@@ -17,3 +17,15 @@ Nice to have:
 * Heroku
 * MongoDB atlas
 * DevOps experience
+* AWS S3
+
+## Mobile Developer
+
+Skills:
+
+* React Native
+* react-native-elements UI Toolkit
+
+Nice to have:
+
+* Experience of publishing applications on Google Play and App Store
