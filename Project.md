@@ -1,3 +1,5 @@
+( A CLEAR TIME TABLE WITH HIGH LEVEL TASKS AND HOURS NEEDED A TABLE IS BEST. SHOW FRONT END AND BACK END TASKS AND MOBILE APP TASKS AND THE HIGH LEVEL TASKS WITHIN EACH OF THESE)
+
  1. Register, Login, Profile page and User related features. (100 hours)
  1. Group page, Posts. (80 hours)
  1. News Feed. (80 hours)
