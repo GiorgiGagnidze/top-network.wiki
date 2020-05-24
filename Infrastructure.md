@@ -3,31 +3,30 @@ Price estimations below heavily depends on the actual application traffic.
 
 ## Heroku
 Node.js and React applications will be hosted on [Heroku](https://www.heroku.com). Heroku has built-in [CI/CD](https://en.wikipedia.org/wiki/CI/CD) pipeline and auto scaling. It can automatically scale allocated resources up-to your limit if the website is having higher traffic than usual.  
-For the MVP we will need one Standard 1x dyno which will cost 25$ + 10$ for CI support per month.  
-For one million users after horizontally and vertically scaling our dynos we will need to spend around 500$ per month for Heroku.
+* For the MVP we will need one Standard 1x dyno which will cost 25$ + 10$ for CI support per month.  
+* For one million users after horizontally and vertically scaling our dynos we will need to spend around 500$ per month for Heroku.
 
 ![heroku_dyno_pricing](https://i.imgur.com/5A3YzSr.png)
 
-* [MongoDB atlas](https://www.mongodb.com/cloud/atlas) for MongoDB.
-MVP atlas pricing will be around 10$ per month. 
-For one million users it will cost around 570$ per month.
+## MongoDB
+We will use [MongoDB atlas](https://www.mongodb.com/cloud/atlas) to host MongoDB database.
+* MVP atlas pricing will be around 10$ per month. 
+* For one million users it will cost around 570$ per month.
 
 ![atlas_pricing](https://i.imgur.com/zdo6x6Y.png)
 
+## AWS S3
 * [AWS S3](https://aws.amazon.com/s3) will be completely free on day one.  
-For one million users if we estimate monthly image/video transfer to 30000 GB and total storage to 10 TB monthly pricing should be around 3000$.
-    
-### Transfer pricing  
-  
+* For one million users if we estimate monthly image/video transfer to 30000 GB and total storage to 10 TB monthly pricing should be around 3000$.
+* Transfer pricing  
 ![transfer_pricing](https://i.imgur.com/1MrIU9s.png)
-  
-### Storage pricing  
-  
+* Storage pricing  
 ![storage_pricing](https://i.imgur.com/p7Uc4Na.png)
 
+## Mobile application publishing costs
 * [Mobile application publishing costs](https://www.quora.com/How-much-does-it-cost-to-publish-a-mobile-app)  
-App Store - 99 $/year  
-Play Store - 25 $ one time fee
+* App Store - 99 $/year  
+* Play Store - 25 $ one time fee
 
 
 [WITH THE IMAGES ITS HARD TO CLEARLY SEE THE PRICING COMPONENTS CAN YOU CLEARLY BULLET POINT THE PRICES AND THE IMAGES CAN ACT AS SUPPORT.
