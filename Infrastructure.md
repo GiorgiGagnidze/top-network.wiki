@@ -15,7 +15,7 @@ For one million users it will cost around 570$ per month.
 
 * [AWS S3](https://aws.amazon.com/s3) will be completely free on day one.  
 For one million users if we estimate monthly image/video transfer to 30000 GB and total storage to 10 TB monthly pricing should be around 3000$.  
-Transfer pricing
+Transfer pricing  
 ![https://i.imgur.com/1MrIU9s.png](transfer_pricing)
-Storage pricing
+Storage pricing  
 ![https://i.imgur.com/p7Uc4Na.png](storage_pricing)
