@@ -6,15 +6,6 @@ Node.js and React applications will be hosted on [Heroku](https://www.heroku.com
 For the MVP we will need one Standard 1x dyno which will cost 25$ + 10$ for CI support per month.  
 For one million users after horizontally and vertically scaling our dynos we will need to spend around 500$ per month for Heroku.
 
-[WITH THE IMAGES ITS HARD TO CLEARLY SEE THE PRICING COMPONENTS CAN YOU CLEARLY BULLET POINT THE PRICES AND THE IMAGES CAN ACT AS SUPPORT.
-
-* DESCRIPTION                                 COMPANY   PRICE 
-* Host Server  (Node.JS and React) 1 x dyno   Heroku   $35 USD per month
-* xxx xxx 
-* xxx
-* xxx
-* xxx]
-
 ![heroku_dyno_pricing](https://i.imgur.com/5A3YzSr.png)
 
 * [MongoDB atlas](https://www.mongodb.com/cloud/atlas) for MongoDB.
@@ -37,3 +28,13 @@ For one million users if we estimate monthly image/video transfer to 30000 GB an
 * [Mobile application publishing costs](https://www.quora.com/How-much-does-it-cost-to-publish-a-mobile-app)  
 App Store - 99 $/year  
 Play Store - 25 $ one time fee
+
+
+[WITH THE IMAGES ITS HARD TO CLEARLY SEE THE PRICING COMPONENTS CAN YOU CLEARLY BULLET POINT THE PRICES AND THE IMAGES CAN ACT AS SUPPORT.
+
+* DESCRIPTION                                 COMPANY   PRICE 
+* Host Server  (Node.JS and React) 1 x dyno   Heroku   $35 USD per month
+* xxx xxx 
+* xxx
+* xxx
+* xxx]
