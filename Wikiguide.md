@@ -3,3 +3,4 @@
 * Hosting, cloud services, deployment - [[Infrastructure]] 
 * High-level work plan - [[Project]]
 * All the requirements and use cases - [[Requirements]]
+* Workforce needed to deliver product - [[Team]]
