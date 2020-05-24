@@ -14,7 +14,7 @@ Node.js and React applications will be hosted on [Heroku](https://www.heroku.com
 ## MongoDB
 We will use [MongoDB atlas](https://www.mongodb.com/cloud/atlas) to host MongoDB database.
 * MVP atlas will be free. 
-* For one million users it will cost around 570$ per month.
+* For one million users it will cost around 570$ per month. We will choose GCP as cloud service provider, us-east1 as a region, 7,5 GB RAM and 370 GB storage.
 
 ![atlas_pricing](https://i.imgur.com/zdo6x6Y.png)
   
