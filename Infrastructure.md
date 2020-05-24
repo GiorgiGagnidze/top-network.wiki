@@ -20,7 +20,7 @@ We will use [MongoDB atlas](https://www.mongodb.com/cloud/atlas) to host MongoDB
   
 ## AWS S3
 * [AWS S3](https://aws.amazon.com/s3) will be completely free on day one.  
-* For one million users if we estimate monthly image/video transfer to 30000 GB and total storage to 10 TB monthly pricing should be around 3000$.
+* For one million users if we estimate monthly image/video transfer to 30000 GB and total storage to 10 TB monthly pricing should be around 2900$.
 * Transfer pricing  
 ![transfer_pricing](https://i.imgur.com/1MrIU9s.png)
 * Storage pricing  
