@@ -25,7 +25,12 @@ We will use popular React technologies:
 * [JsonWebToken](https://www.npmjs.com/package/jsonwebtoken) for authentication.
 * [Sendgrid](https://sendgrid.com/) to send emails.
 * Follow all the industry standards for security (like not saving passwords but "salting" and hashing it with [bcryptjs](https://www.npmjs.com/package/bcryptjs)).
-* We will store video and image files in [AWS S3](https://aws.amazon.com/s3/)
+* We will store video and image files in [AWS S3](https://aws.amazon.com/s3/)  
+  
+## Mobile Application
+
+We are going to have one code base for iOS and Android not to spend too much resources. [React Native](https://reactnative.dev/) is the best choice to build such cross-platform mobile apps.
+* [react-native-elements](https://www.npmjs.com/package/react-native-elements) - the most popular React Native UI Toolkit.
 
 ## Newsfeed
 
