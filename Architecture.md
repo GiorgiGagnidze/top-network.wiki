@@ -25,6 +25,7 @@ We will use popular React technologies:
 * [JsonWebToken](https://www.npmjs.com/package/jsonwebtoken) for authentication.
 * [Sendgrid](https://sendgrid.com/) to send emails.
 * Follow all the industry standards for security (like not saving passwords but "salting" and hashing it with [bcryptjs](https://www.npmjs.com/package/bcryptjs)).
+* We will store video and image files in [AWS S3](https://aws.amazon.com/s3/)
 
 ## Newsfeed
 
