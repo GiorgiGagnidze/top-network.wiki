@@ -5,6 +5,15 @@ Price estimations below heavily depends on the actual application traffic.
 For the MVP we will need one Standard 1x dyno which will cost 25$ + 10$ for CI support per month.
 For one million users after horizontally and vertically scaling our dynos we will need to spend around 500$ per month for Heroku.
 
+[WITH THE IMAGES ITS HARD TO CLEARLY SEE THE PRICING COMPONENTS< CAN YOU CLEARLY BULLET POINT THE PRICES AND TEH IMAGES CAN ACT AS SUPPORT.
+
+DESCRIPTION                                 COMPANY   PRICE 
+Host Server  (Node.JS and React) 1 x dyno   Heroku   $35 USD per month
+xxx xxx 
+xxx
+xxx
+xxx]
+
 ![heroku_dyno_pricing](https://i.imgur.com/5A3YzSr.png)
 
 * [MongoDB atlas](https://www.mongodb.com/cloud/atlas) for MongoDB.
