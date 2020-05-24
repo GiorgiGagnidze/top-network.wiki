@@ -18,7 +18,8 @@ Nice to have:
 * MongoDB atlas
 * DevOps experience
 * AWS S3
-
+  
+  
 ## Mobile Developer
 
 Skills:
