@@ -10,14 +10,14 @@ Node.js and React applications will be hosted on [Heroku](https://www.heroku.com
 1. 10 x (Standard 1x)
 
 ![heroku_dyno_pricing](https://i.imgur.com/5A3YzSr.png)
-
+  
 ## MongoDB
 We will use [MongoDB atlas](https://www.mongodb.com/cloud/atlas) to host MongoDB database.
 * MVP atlas pricing will be around 10$ per month. 
 * For one million users it will cost around 570$ per month.
 
 ![atlas_pricing](https://i.imgur.com/zdo6x6Y.png)
-
+  
 ## AWS S3
 * [AWS S3](https://aws.amazon.com/s3) will be completely free on day one.  
 * For one million users if we estimate monthly image/video transfer to 30000 GB and total storage to 10 TB monthly pricing should be around 3000$.
@@ -25,7 +25,7 @@ We will use [MongoDB atlas](https://www.mongodb.com/cloud/atlas) to host MongoDB
 ![transfer_pricing](https://i.imgur.com/1MrIU9s.png)
 * Storage pricing  
 ![storage_pricing](https://i.imgur.com/p7Uc4Na.png)
-
+  
 ## Mobile application publishing costs
 * [Mobile application publishing costs](https://www.quora.com/How-much-does-it-cost-to-publish-a-mobile-app)  
 * App Store - 99 $/year  
