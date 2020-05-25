@@ -14,7 +14,9 @@ Node.js and React applications will be hosted on [Heroku](https://www.heroku.com
 ## MongoDB
 We will use [MongoDB atlas](https://www.mongodb.com/cloud/atlas) to host MongoDB database.
 * MVP atlas will be free. 
-* For one million users it will cost around 570$ per month. We will choose GCP as cloud service provider, us-east1 as a region, 7,5 GB RAM and 370 GB storage.
+* For one million users it will cost around 570$ per month. We will choose GCP as cloud service provider, us-east1 as a region, 7,5 GB RAM and 370 GB storage.  
+On average, let’s assume we need to have around 250 posts in every user’s feed that we want to keep in memory for a quick fetch. Let’s also assume that on average each post would be 1KB in size. This would mean that we need to store roughly 250KB of data per user. To store all this data for all 1m users we would need around 250GB of memory.  
+120GB(270 - 250) will be left to store all the MongoDB 'collections' and 'documents' which is more than enough for 1m users.
 
 ![atlas_pricing](https://i.imgur.com/zdo6x6Y.png)
   
