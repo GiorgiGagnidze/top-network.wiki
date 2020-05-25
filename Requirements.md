@@ -1,2 +1,1 @@
-* [Project requirements and use cases.](https://www.dropbox.com/s/1fongx73zd79f5r/SocialNetwork%20-%20Additional%20Info.xlsx?dl=0)
-* Payment system and/or blockchain based award/monetization system may be added later.
+* [Project requirements and use cases.](https://www.dropbox.com/s/nudi4spcxsgwynr/Database.xlsx?dl=0)
