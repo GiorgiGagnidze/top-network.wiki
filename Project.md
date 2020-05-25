@@ -6,7 +6,7 @@
 * Create endpoint(s) to update user related info. Implement avatar upload endpoint. User subscribe support. (6 hours)
 * Add any missing endpoints that was needed in front-end (8 hours)
 * Unit and integration testing (8 hours)
-### Group page, Posts. (24 hours)
+### Group page, Posts. (64 hours)
 * Group create/edit/delete endpoints. (4 hours)
 * Post create/edit/delete endpoints. Share, like, translate, follow, block post(20 hours)
 * Hashtag and schedule posts (8 hours)
