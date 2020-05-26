@@ -1,16 +1,23 @@
-## Full-stack Developer
+## Front-end Developer
 
 Skills:
 
-* MERN stack (MongoDB, Express.js, React, Node.js)
+* React
 * Material-UI
 * Redux
 * React Hooks
-* Redis
+* Testing (Jest, Cypress)
+  
+## Back-end Developer
+
+Skills:
+
+* Node.js
+* Express.js
+* MongoDB
 * JWT
 * Mongoose ODM
-* Testing (Jest, Mocha, Chai, Cypress)
-
+* Testing (Mocha, Chai, Chai-http)
 
 Nice to have:
 
